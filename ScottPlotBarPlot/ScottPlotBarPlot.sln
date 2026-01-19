@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScottPlotBarPlot", "ScottPlotBarPlot\ScottPlotBarPlot.csproj", "{E8AD58DA-59EE-461D-8794-130299D9C2EE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E8AD58DA-59EE-461D-8794-130299D9C2EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E8AD58DA-59EE-461D-8794-130299D9C2EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E8AD58DA-59EE-461D-8794-130299D9C2EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E8AD58DA-59EE-461D-8794-130299D9C2EE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5E23C70C-2753-44EB-AA28-882DDB4DB3C3}
+	EndGlobalSection
+EndGlobal
